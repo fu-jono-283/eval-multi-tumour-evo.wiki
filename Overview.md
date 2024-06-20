@@ -60,15 +60,6 @@ combinations which can be represented as interconnected dimensions that form a c
   <img src="https://github.com/fu-jono-283/eval-multi-tumour-evo/assets/165546243/9e3b9157-2588-4dae-bf0c-a72ba78f2e04" alt="Capture">
 </p>
 
-***
-
-For each method, we observe significance in the impact of several parameters. 
-
-<p align="center">
-  <img src="https://github.com/fu-jono-283/eval-multi-tumour-evo/assets/165546243/f4e17110-4c29-44b0-99c5-f06fdfea2db8" alt="Capture">
-</p>
-
-***
 We determine that manipulation of the VCF-PB data allows for similar tree reconstruction accuracy to that of scSEQ estimation methods. 
 
 <p align="center">
